@@ -77,10 +77,11 @@ interface SignInParams {
 }
 
 interface SignUpParams {
-  uid: string;
-  name: string;
+  // uid: string;
+  // name: string;
   email: string;
-  password: string;
+  idToken: string;
+  // password: string;
 }
 
 type FormType = "sign-in" | "sign-up";
